@@ -1,0 +1,5 @@
+Subset,Comparison,Hybrid_Only_Right,Base_Only_Right,Chi2_Stat,p_value
+Full Test,VENOM-Net vs XGBoost,28,14,4.0238,4.4862e-02
+Full Test,VENOM-Net vs ResMLP,19,22,0.0976,7.5478e-01
+Early-Onset (≤30 min),VENOM-Net vs XGBoost,5,5,0.1,7.5183e-01
+Early-Onset (≤30 min),VENOM-Net vs ResMLP,3,0,1.3333,2.4821e-01

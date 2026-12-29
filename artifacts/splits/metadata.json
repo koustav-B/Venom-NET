@@ -1,0 +1,36 @@
+{
+  "label_map": {
+    "Black_Widow_Spider": 0,
+    "Harmless_Insect": 1,
+    "Scorpion": 2,
+    "Viper_Snake": 3
+  },
+  "class_names": [
+    "Black_Widow_Spider",
+    "Harmless_Insect",
+    "Scorpion",
+    "Viper_Snake"
+  ],
+  "gender_map": {
+    "Female": 0,
+    "Male": 1,
+    "Other": 2
+  },
+  "swelling_map": {
+    "None": 0,
+    "Mild": 1,
+    "Medium": 2,
+    "Severe": 3
+  },
+  "feature_cols": [
+    "Age",
+    "Gender",
+    "Time_Since_Bite_Min",
+    "Heart_Rate_BPM",
+    "Blood_Pressure_Systolic",
+    "Local_Swelling",
+    "Muscle_Paralysis_Present",
+    "Blood_Coagulation_Failure",
+    "Shock_Index"
+  ]
+}

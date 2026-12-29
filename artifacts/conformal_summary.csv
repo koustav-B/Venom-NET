@@ -1,0 +1,4 @@
+Target_Coverage,Empirical_Coverage,Mean_Set_Size,Pct_Empty,Pct_Singleton,Pct_Ambiguous_(>1)
+90%,0.89928,0.899595,10.0405,89.9595,0.0
+95%,0.94923,0.94969,5.031,94.96900000000001,0.0
+99%,0.990085,0.99267,0.733,99.26700000000001,0.0
